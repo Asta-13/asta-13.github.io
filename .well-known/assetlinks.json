@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "mn.hsk5ji.app",
-    "sha256_cert_fingerprints": ["SHA256: 50:59:42:BE:3C:35:04:22:5C:96:91:F0:04:5D:5D:EB:65:13:1D:31:83:A9:4B:C0:12:51:01:15:E5:A6:E6:0F"]
+    "sha256_cert_fingerprints": ["50:59:42:BE:3C:35:04:22:5C:96:91:F0:04:5D:5D:EB:65:13:1D:31:83:A9:4B:C0:12:51:01:15:E5:A6:E6:0F"]
   }
 }]
